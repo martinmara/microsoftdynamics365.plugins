@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Agic.Plugin.EmployeeGoal/Agic.Plugin.EmployeeGoal.csproj" Id="36f0d782-a79f-4c40-beb7-9796947a5d09" />
+  <Project Path="Agic.Plugin.EmployeePerformance/Agic.Plugin.EmployeePerformance.csproj" Id="84f1163f-432d-4aaf-868a-e4fc58a62cc5" />
+</Solution>
